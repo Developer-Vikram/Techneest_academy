@@ -21,7 +21,7 @@ export default function FunFact() {
   return (
     <section
       aria-label="Academy statistics"
-      className="relative overflow-hidden bg-canvas py-16 md:py-24"
+      className="relative overflow-hidden bg-canvas py-10 md:py-14"
     >
       {/* top brand hairline (hero se clean separation) */}
       <div
@@ -54,9 +54,9 @@ export default function FunFact() {
       />
 
       <div className="relative z-10 mx-auto max-w-[95rem] px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+        <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
           {/* COUNTERS */}
-          <div className="order-1">
+          <div className="order-1 min-w-0">
             <span className="inline-flex items-center gap-2 rounded-full border border-brand/20 bg-white px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-brand shadow-card">
               <span
                 className="h-1.5 w-1.5 rounded-full bg-brand-gradient"
@@ -103,7 +103,7 @@ export default function FunFact() {
           </div>
 
           {/* IMAGE */}
-          <div className="relative order-2 mx-auto w-full max-w-xl lg:max-w-none">
+          <div className="relative order-2 mx-auto w-full max-w-xl min-w-0 pb-6 lg:max-w-none lg:pb-0">
             {/* offset gradient frame */}
             <div
               aria-hidden="true"

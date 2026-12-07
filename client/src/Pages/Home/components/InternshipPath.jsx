@@ -5,21 +5,38 @@ import { ArrowRight, ShoppingCart, Hammer, BadgeCheck, BriefcaseBusiness } from 
 import SmartImage from "../../../Components/SmartImage";
 import { PATH_STEPS } from "../../../Data/content";
 import { INTERNSHIP_IMAGES } from "../../../Data/images";
+import shapeDots from "../../../assets/pattern-1 (1).svg";
+import shapeSpark from "../../../assets/light.svg";
 
 const STEP_ICONS = [ShoppingCart, Hammer, BadgeCheck, BriefcaseBusiness];
 
 const InternshipPath = () => {
   return (
-    <section className="bg-white py-12 md:py-20" aria-label="Four-step path">
-      <div className="mx-auto max-w-[95rem] px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-5 lg:gap-16">
+    <section
+      className="relative overflow-hidden bg-canvas py-10 md:py-14"
+      aria-label="Four-step path"
+    >
+      <img
+        src={shapeDots}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute right-6 top-12 hidden w-12 opacity-35 hue-rotate-[95deg] md:block"
+      />
+      <img
+        src={shapeSpark}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-12 left-8 hidden w-9 opacity-45 md:block"
+      />
+      <div className="relative z-10 mx-auto max-w-[95rem] px-4 sm:px-6 lg:px-8">
+        <div className="grid items-center gap-8 lg:grid-cols-5 lg:gap-12">
           {/* IMAGE SIDE */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.6 }}
-            className="relative lg:col-span-2"
+            className="relative min-w-0 pb-4 lg:col-span-2 lg:pb-0"
           >
             <div
               aria-hidden="true"
@@ -47,7 +64,7 @@ const InternshipPath = () => {
           </motion.div>
 
           {/* STEPS SIDE */}
-          <div className="lg:col-span-3">
+          <div className="min-w-0 lg:col-span-3">
             <span className="inline-flex items-center gap-2 rounded-full bg-soft px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-brand">
               <span className="h-1.5 w-1.5 rounded-full bg-brand-gradient" aria-hidden="true" />
               Your path
@@ -61,7 +78,7 @@ const InternshipPath = () => {
               Techneest student moves from day one to real work.
             </p>
 
-            <ol className="relative mt-10 space-y-6">
+            <ol className="relative mt-7 space-y-4">
               {/* connecting line */}
               <span
                 aria-hidden="true"
@@ -82,7 +99,7 @@ const InternshipPath = () => {
                     <span className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border-4 border-white bg-navy text-white shadow-md">
                       <Icon size={22} aria-hidden="true" />
                     </span>
-                    <div className="rounded-2xl border border-line bg-canvas p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-softdeep hover:bg-white hover:shadow-card flex-1">
+                    <div className="flex-1 rounded-2xl border border-line bg-white p-5 shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:border-softdeep hover:shadow-lift">
                       <h3 className="text-base font-bold text-navy">
                         <span className="mr-2 bg-brand-gradient bg-clip-text text-sm font-extrabold text-transparent">
                           0{index + 1}
@@ -98,7 +115,7 @@ const InternshipPath = () => {
               })}
             </ol>
 
-            <div className="mt-10">
+            <div className="mt-7">
               <Link
                 to="/internship"
                 className="group inline-flex items-center gap-2 rounded-full border-2 border-navy px-7 py-3.5 text-sm font-bold text-navy transition-all duration-300 hover:bg-navy hover:text-white"

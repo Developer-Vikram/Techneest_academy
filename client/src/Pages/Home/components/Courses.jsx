@@ -30,6 +30,8 @@ import "swiper/css/pagination";
 import { FEATURED_COURSE } from "../../../Data/content";
 import { COURSES_IMAGES } from "../../../Data/images";
 import SmartImage from "../../../Components/SmartImage";
+import shapeSpark from "../../../assets/light.svg";
+import shapeBlob from "../../../assets/shape-1_4.svg";
 
 // =========================================
 // PRICE BLOCK (shared by card + showcase)
@@ -342,8 +344,20 @@ export default function Courses() {
   // =========================================
 
   return (
-    <section className="w-full bg-canvas py-12 md:py-20" id="courses">
-      <div className="mx-auto max-w-[95rem] px-4 sm:px-6 lg:px-8">
+    <section className="relative w-full overflow-hidden bg-canvas py-10 md:py-14" id="courses">
+      <img
+        src={shapeBlob}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-16 top-10 hidden w-44 opacity-60 lg:block"
+      />
+      <img
+        src={shapeSpark}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute right-10 top-14 hidden w-9 opacity-50 lg:block"
+      />
+      <div className="relative z-10 mx-auto max-w-[95rem] px-4 sm:px-6 lg:px-8">
 
         {/* SECTION HEADER */}
         <motion.div
@@ -408,7 +422,7 @@ export default function Courses() {
         {!isLoading && !error && filteredCourses.length > 1 && (
           <>
             {/* Desktop Swiper View */}
-            <div className="mt-12 mb-3 hidden md:block md:mt-16">
+            <div className="mt-8 mb-3 hidden min-w-0 md:block md:mt-10">
               <Swiper
                 ref={swiperRef}
                 spaceBetween={24}
@@ -449,7 +463,7 @@ export default function Courses() {
             </div>
 
             {/* Mobile Grid View */}
-            <div className="mt-12 mb-4 grid gap-6 sm:gap-8 md:hidden">
+            <div className="mt-8 mb-2 grid gap-5 sm:gap-6 md:hidden">
               {filteredCourses.map((item) => (
                 <React.Fragment key={item._id}>
                   {renderCourseCard(item)}

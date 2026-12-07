@@ -75,7 +75,7 @@ const FAQ = () => {
     }
 
     return (
-        <section className="w-full bg-white py-12 md:py-20">
+        <section className="w-full bg-canvas py-10 md:py-14">
             <div className="mx-auto max-w-[95rem] px-4 sm:px-6 lg:px-8">
 
                 {/* Section Header */}
@@ -100,7 +100,7 @@ const FAQ = () => {
                 </div>
 
                 {/* FAQ Grid - Desktop */}
-                <div className="mt-12 hidden gap-4 md:grid md:grid-cols-2">
+                <div className="mt-8 hidden gap-4 md:grid md:grid-cols-2">
                     {faqs.map((faq, index) => {
                         const Icon = faq.icon
                         const isOpen = activeIndex === index
@@ -163,7 +163,7 @@ const FAQ = () => {
                 </div>
 
                 {/* FAQ List - Mobile (Vertical) */}
-                <div className="mt-12 space-y-3 md:hidden">
+                <div className="mt-8 space-y-3 md:hidden">
                     {faqs.map((faq, index) => {
                         const Icon = faq.icon
                         const isOpen = activeIndex === index
@@ -225,7 +225,7 @@ const FAQ = () => {
                 {/* Quick Stats */}
                 <div className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
 
-                    <div className="rounded-2xl border border-line bg-canvas p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-card">
+                    <div className="rounded-2xl border border-line bg-white p-5 text-center shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift">
                         <span className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-soft">
                             <Clock size={22} className="text-brand" aria-hidden="true" />
                         </span>
@@ -233,7 +233,7 @@ const FAQ = () => {
                         <p className="mt-1 text-xs text-muted">Always here to help</p>
                     </div>
 
-                    <div className="rounded-2xl border border-line bg-canvas p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-card">
+                    <div className="rounded-2xl border border-line bg-white p-5 text-center shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift">
                         <span className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-green-100">
                             <Zap size={22} className="text-green-600" aria-hidden="true" />
                         </span>
@@ -241,7 +241,7 @@ const FAQ = () => {
                         <p className="mt-1 text-xs text-muted">Within 2 hours</p>
                     </div>
 
-                    <div className="rounded-2xl border border-line bg-canvas p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-card">
+                    <div className="rounded-2xl border border-line bg-white p-5 text-center shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift">
                         <span className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-soft">
                             <Shield size={22} className="text-iris" aria-hidden="true" />
                         </span>
@@ -249,7 +249,7 @@ const FAQ = () => {
                         <p className="mt-1 text-xs text-muted">100% safe platform</p>
                     </div>
 
-                    <div className="rounded-2xl border border-line bg-canvas p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-card">
+                    <div className="rounded-2xl border border-line bg-white p-5 text-center shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift">
                         <span className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-orange-50">
                             <Users size={22} className="text-warm" aria-hidden="true" />
                         </span>

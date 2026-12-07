@@ -187,11 +187,11 @@ const Projects = () => {
     }
 
     return (
-        <section className="w-full overflow-hidden bg-white py-12 md:py-20">
+        <section className="w-full overflow-hidden bg-white py-10 md:py-14">
             <div className="mx-auto max-w-[95rem] px-4 sm:px-6 lg:px-8">
 
                 {/* Section Header */}
-                <div className="mx-auto mb-10 max-w-3xl text-center">
+                <div className="mx-auto mb-7 max-w-3xl text-center md:mb-9">
                     <span className="inline-flex items-center gap-2 rounded-full bg-soft px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-brand">
                         <Briefcase size={14} aria-hidden="true" />
                         Student success showcase
@@ -210,24 +210,24 @@ const Projects = () => {
                 </div>
 
                 {/* Projects Swiper Carousel */}
-                <div className="relative px-0 md:px-12">
+                <div className="relative min-w-0 px-0 md:px-12">
                     {/* Custom Navigation Buttons */}
                     <button
                         type="button"
                         onClick={handlePrev}
-                        className="absolute -left-4 top-1/2 z-20 -translate-y-1/2 cursor-pointer rounded-full border border-line bg-white p-3 shadow-lg transition-all duration-300 hover:bg-brand-gradient hover:text-white md:-left-6"
+                        className="absolute left-1 top-1/2 z-20 -translate-y-1/2 cursor-pointer rounded-full border border-line bg-white/95 p-2.5 shadow-lg transition-all duration-300 hover:bg-brand-gradient hover:text-white md:left-0 md:p-3"
                         aria-label="Previous slide"
                     >
-                        <ChevronLeft size={22} className="text-navy group-hover:text-white transition-colors" />
+                        <ChevronLeft size={20} className="text-navy transition-colors" />
                     </button>
 
                     <button
                         type="button"
                         onClick={handleNext}
-                        className="absolute -right-4 top-1/2 z-20 -translate-y-1/2 cursor-pointer rounded-full border border-line bg-white p-3 shadow-lg transition-all duration-300 hover:bg-brand-gradient hover:text-white md:-right-6"
+                        className="absolute right-1 top-1/2 z-20 -translate-y-1/2 cursor-pointer rounded-full border border-line bg-white/95 p-2.5 shadow-lg transition-all duration-300 hover:bg-brand-gradient hover:text-white md:right-0 md:p-3"
                         aria-label="Next slide"
                     >
-                        <ChevronRight size={22} className="text-navy transition-colors" />
+                        <ChevronRight size={20} className="text-navy transition-colors" />
                     </button>
 
                     <Swiper
@@ -370,7 +370,7 @@ const Projects = () => {
                 </div>
 
                 {/* Bottom CTA */}
-                <div className="mt-10 text-center">
+                <div className="mt-7 text-center">
                     <p className="mb-4 text-sm text-muted md:text-base">
                         Want to build projects like these and showcase them in your portfolio?
                     </p>

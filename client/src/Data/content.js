@@ -49,14 +49,34 @@ export const FOOTER_LINKS = {
   ],
 };
 
-/* ---------- Home: Hero carousel slides ---------- */
+/* ---------- Home: Hero section ---------- */
+
+export const HERO_PARTNERSHIP = {
+  eyebrow: "Strategic Industry Partnership",
+  academy: "Techneest Academy",
+  partner: "Maxify Web Solution",
+  summary: "Industry-backed training, live agency projects & real internship track",
+};
+
+export const HERO_HIGHLIGHTS = [
+  "Project-based practical training",
+  "Expert mentor code & campaign reviews",
+  "Built-in internship after completion",
+  "200+ students placed at partners",
+];
+
+export const HERO_TRUST_METRICS = [
+  { value: "1,525+", label: "Students Enrolled" },
+  { value: "200+", label: "Students Placed" },
+  { value: "4.9/5", label: "Mentor Rating" },
+];
 
 export const HERO_SLIDES = [
   {
     badge: "Web development, end to end",
-    title1: "Learn web development.",
-    title2: "Get a real internship.",
-    text: "Techneest Academy teaches one craft properly — building for the web. Enrol, learn by shipping projects, and step into an internship when you complete your course.",
+    title1: "Learn in-demand skills.",
+    title2: "Step into a real career.",
+    text: "Techneest Academy partners with Maxify Web Solution to deliver practical, industry-focused training — learn by building real projects and unlock a guided internship upon completion.",
   },
   {
     badge: "Project-based learning",
@@ -66,28 +86,48 @@ export const HERO_SLIDES = [
   },
   {
     badge: "Mentor support",
-    title1: "Learn beside developers",
+    title1: "Learn beside experts",
     title2: "who ship for a living.",
-    text: "Industry mentors review your code, unblock you fast, and push your work to professional standards — the same standards the internship expects.",
+    text: "Industry mentors from Techneest Academy and Maxify Web Solution review your work, unblock you fast, and guide you to professional standards.",
   },
   {
     badge: "Career outcome",
-    title1: "From first line of code",
-    title2: "to first real assignment.",
-    text: "A certificate gets you a glance. Production experience gets you a conversation. Finish your course and start building on a real team.",
+    title1: "From first lesson",
+    title2: "to real team placement.",
+    text: "A certificate gets you a glance. Production experience gets you hired. Finish your course, complete your internship, and launch your career.",
   },
 ];
 
 export const HERO_CTAS = {
   primary: { label: "Explore Courses", path: "/courses" },
-  secondary: { label: "How the internship works", path: "/internship" },
+  secondary: { label: "How Internship Works", path: "/internship" },
 };
 
-/* Floating glass cards layered over the hero */
+/* Floating cards layered over the light hero visual */
 export const HERO_FLOATING_CARDS = [
-  { title: "Internship after course completion", meta: "Included with every course" },
-  { title: "Live student projects", meta: "Real clients, real deployments" },
+  { title: "Techneest × Maxify", meta: "Official Industry Partnership" },
+  { title: "200+ Students Placed", meta: "Across partner companies" },
 ];
+
+/* ---------- Home: Partner Companies ---------- */
+
+export const PARTNER_COMPANIES_CONTENT = {
+  badge: "Industry Partnerships & Placements",
+  title: "Trusted by hiring partners where",
+  highlight: "200+ students are placed",
+  subtitle:
+    "Techneest Academy collaborates with forward-thinking agencies, digital studios, and technology companies to bridge classroom learning with real-world careers.",
+  placementStat: {
+    value: "200+",
+    label: "Students Placed",
+    detail: "Working across our partner companies & agency network",
+  },
+  highlights: [
+    "Direct internship & placement pathways",
+    "Industry-reviewed student portfolios",
+    "Collaborative live agency exposure",
+  ],
+};
 
 /* ---------- Home: Why Choose Us ---------- */
 

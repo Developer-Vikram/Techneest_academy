@@ -185,7 +185,7 @@ const Testimonials = () => {
 
   if (loading) {
     return (
-      <section className="w-full bg-canvas py-16" aria-label="Student stories">
+      <section className="w-full bg-white py-16" aria-label="Student stories">
         <div className="flex items-center justify-center">
           <div
             className="h-10 w-10 animate-spin rounded-full border-4 border-softdeep border-t-brand"
@@ -199,7 +199,7 @@ const Testimonials = () => {
 
   if (!testimonials.length) {
     return (
-      <section className="w-full bg-canvas py-16" aria-label="Student stories">
+      <section className="w-full bg-white py-16" aria-label="Student stories">
         <div className="mx-auto max-w-md rounded-2xl border border-line bg-white p-8 text-center shadow-card">
           <p className="text-base font-bold text-navy">
             Student stories are on the way
@@ -215,7 +215,7 @@ const Testimonials = () => {
 
   return (
     <section
-      className="w-full overflow-hidden bg-canvas py-12 md:py-16"
+      className="w-full overflow-hidden bg-white py-10 md:py-14"
       aria-label="Student stories"
       onMouseEnter={() => setIsAutoPlaying(false)}
       onMouseLeave={() => setIsAutoPlaying(true)}

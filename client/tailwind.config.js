@@ -20,6 +20,7 @@ export default {
         aqua: "#22D3EE" /* cyan accent */,
         iris: "#5B3DF5" /* indigo / violet */,
         warm: "#FF8A3D" /* orange accent (sparingly) */,
+        coral: "#FF4D6D" /* coral-rose accent from logo left ribbon */,
         magenta: "#D946EF" /* magenta accent (gradients only) */,
         soft: "#EEF3FF",
         softdeep: "#D9E4FF",
@@ -51,12 +52,14 @@ export default {
           "linear-gradient(90deg, #22D3EE 0%, #1D6BFF 50%, #5B3DF5 100%)",
         "brand-gradient-r":
           "linear-gradient(135deg, #22D3EE 0%, #1D6BFF 55%, #5B3DF5 100%)",
-        "warm-gradient": "linear-gradient(90deg, #FF8A3D 0%, #D946EF 100%)",
+        "warm-gradient":
+          "linear-gradient(90deg, #FFB020 0%, #FF4D6D 55%, #D946EF 100%)",
       },
 
       animation: {
         scroll: "scroll 25s linear infinite",
         gradientMove: "gradientMove 4s linear infinite",
+        floatSlow: "floatSlow 6s ease-in-out infinite",
       },
 
       keyframes: {
@@ -67,6 +70,10 @@ export default {
         gradientMove: {
           "0%": { backgroundPosition: "0% 50%" },
           "100%": { backgroundPosition: "100% 50%" },
+        },
+        floatSlow: {
+          "0%, 100%": { transform: "translateY(0px)" },
+          "50%": { transform: "translateY(-10px)" },
         },
       },
     },

@@ -5,10 +5,12 @@ import { ArrowRight, Headphones, Mail, MessageCircle, Phone } from "lucide-react
 import SmartImage from "../../../Components/SmartImage";
 import { HOME_FINAL_CTA, SITE } from "../../../Data/content";
 import { CTA_IMAGES } from "../../../Data/images";
+import shapeWhiteDots from "../../../assets/90.svg";
+import shapeSpark from "../../../assets/ding.svg";
 
 const FinalCTA = () => {
   return (
-    <section aria-label="Get started" className="bg-canvas px-4 pb-12 sm:px-6 md:pb-20 lg:px-8">
+    <section aria-label="Get started" className="bg-canvas px-4 pb-10 sm:px-6 md:pb-14 lg:px-8">
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -30,8 +32,20 @@ const FinalCTA = () => {
           aria-hidden="true"
           className="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-iris/70"
         />
+        <img
+          src={shapeWhiteDots}
+          alt=""
+          aria-hidden="true"
+          className="pointer-events-none absolute left-6 top-6 hidden w-24 opacity-60 sm:block"
+        />
+        <img
+          src={shapeSpark}
+          alt=""
+          aria-hidden="true"
+          className="pointer-events-none absolute bottom-6 right-8 hidden w-10 opacity-40 sm:block"
+        />
 
-        <div className="relative z-10 px-6 py-14 text-center md:px-12 md:py-20">
+        <div className="relative z-10 px-5 py-10 text-center sm:px-8 md:px-12 md:py-14">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-white backdrop-blur-sm">
             <Headphones size={14} aria-hidden="true" />
             Start today
@@ -67,7 +81,7 @@ const FinalCTA = () => {
           </div>
 
           {/* Support cards */}
-          <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-4 md:grid-cols-3">
+          <div className="mx-auto mt-8 grid max-w-4xl grid-cols-1 gap-3.5 md:mt-10 md:grid-cols-3 md:gap-4">
             <a
               href={`mailto:${SITE.contact.email}`}
               className="glass flex items-center gap-4 rounded-2xl p-4 text-left transition-all duration-300 hover:bg-white/20"

@@ -30,7 +30,7 @@ const Gallery = () => {
   };
 
   return (
-    <section className="bg-canvas py-12 md:py-20" aria-label="Academy gallery">
+    <section className="bg-canvas py-10 md:py-14" aria-label="Academy gallery">
       <div className="mx-auto max-w-[95rem] px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge={GALLERY.badge}
@@ -39,7 +39,7 @@ const Gallery = () => {
           subtitle={GALLERY.subtitle}
         />
 
-        <div className="mt-12 grid auto-rows-[180px] grid-cols-2 gap-4 sm:auto-rows-[200px] lg:grid-cols-12 lg:auto-rows-[220px]">
+        <div className="mt-8 grid auto-rows-[160px] grid-cols-2 gap-3 sm:auto-rows-[190px] sm:gap-4 lg:grid-cols-12 lg:auto-rows-[210px]">
           {GALLERY_IMAGES.map((image, index) => (
             <motion.button
               key={image.src}

@@ -12,6 +12,7 @@ import Projects from './components/Projects';
 import CertificateSection from './components/CertificateSection';
 import Mentors from './components/Mentors';
 import InternshipPath from './components/InternshipPath';
+import PartnerSection from './components/PartnerSection';
 import Gallery from './components/Gallery';
 import TestimonialSection from './components/Testmonial';
 import FAQ from './components/FAQ';
@@ -56,6 +57,7 @@ const Home = () => {
         <CertificateSection />
         <Mentors />
         <InternshipPath />
+        <PartnerSection />
         <Gallery />
         <TestimonialSection />
         <FAQ />

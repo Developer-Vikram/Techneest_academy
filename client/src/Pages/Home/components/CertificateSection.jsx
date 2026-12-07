@@ -1,4 +1,3 @@
-import React from "react";
 import { motion } from "framer-motion";
 import {
   Award,
@@ -9,9 +8,10 @@ import {
 } from "lucide-react";
 
 // APNI PDF YAHAN IMPORT KARO
+import image from "../../../assets/certificate.png";
 import SampleCertificate from "../../../assets/certificatePDF.pdf"; // <-- APNI PDF KA PATH DALO
-import SmartImage from "../../../Components/SmartImage";
-import { CERTIFICATE_IMAGES } from "../../../Data/images";
+import shapeDots from "../../../assets/pattern-2.svg";
+import shapeSparkle from "../../../assets/shape-1.svg";
 
 const CertificateSection = () => {
   // PDF DOWNLOAD FUNCTION
@@ -47,7 +47,7 @@ const CertificateSection = () => {
 
   return (
     <section
-      className="relative overflow-hidden bg-canvas py-12 md:py-20"
+      className="relative overflow-hidden bg-canvas py-10 md:py-14"
       aria-label="Certification"
     >
       {/* BACKGROUND */}
@@ -59,15 +59,28 @@ const CertificateSection = () => {
         aria-hidden="true"
         className="pointer-events-none absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-softdeep/70 blur-3xl"
       />
+      <img
+        src={shapeDots}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute right-10 top-10 hidden w-16 opacity-35 hue-rotate-[95deg] lg:block"
+      />
+      <img
+        src={shapeSparkle}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-14 left-10 hidden w-10 opacity-45 lg:block"
+      />
 
       <div className="relative z-10 mx-auto max-w-[95rem] px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+        <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
           {/* LEFT CONTENT */}
           <motion.div
             initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
+            className="min-w-0"
           >
             <span className="inline-flex items-center gap-2 rounded-full border border-softdeep bg-soft px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-brand">
               <Award size={14} aria-hidden="true" />
@@ -88,7 +101,10 @@ const CertificateSection = () => {
             {/* FEATURES */}
             <div className="mt-8 space-y-5">
               {features.map((feature) => (
-                <div key={feature.title} className="group flex items-start gap-4">
+                <div
+                  key={feature.title}
+                  className="group flex items-start gap-4"
+                >
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white text-brand shadow-card transition-colors duration-300 group-hover:bg-brand-gradient group-hover:text-white">
                     <feature.icon size={20} aria-hidden="true" />
                   </span>
@@ -121,7 +137,7 @@ const CertificateSection = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="relative flex justify-center"
+            className="relative flex min-w-0 justify-center"
           >
             <div className="relative w-full max-w-2xl">
               {/* glow */}
@@ -133,7 +149,7 @@ const CertificateSection = () => {
               {/* CERTIFICATE PREVIEW CARD */}
               <div className="relative overflow-hidden rounded-2xl border border-line bg-white p-3 shadow-2xl">
                 <img
-                  src="https://i.ibb.co/wNLSTbRD/certificate-ssss-jpg.jpg"
+                  src={image}
                   alt="Sample Techneest Academy certificate of completion"
                   loading="lazy"
                   onError={(e) => {
@@ -145,16 +161,6 @@ const CertificateSection = () => {
                 <span className="absolute right-6 top-6 inline-flex items-center gap-1.5 rounded-full bg-navy/85 px-3 py-1.5 text-[11px] font-bold text-white backdrop-blur-sm">
                   <Award size={12} aria-hidden="true" /> Sample certificate
                 </span>
-              </div>
-
-              {/* celebration photo */}
-              <div className="relative mt-4 w-44 sm:w-56">
-                <SmartImage
-                  src={CERTIFICATE_IMAGES.celebration}
-                  alt="Student celebrating after completing a course"
-                  ratioClass="aspect-[4/3] rounded-2xl ring-4 ring-white"
-                  className="shadow-xl"
-                />
               </div>
             </div>
           </motion.div>
